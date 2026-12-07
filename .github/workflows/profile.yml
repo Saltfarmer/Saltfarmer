@@ -1,0 +1,40 @@
+# Refreshes the profile once a day: the contribution snake and the latest blog posts.
+# Uses only GitHub's built-in token: no personal token or API key to set up.
+name: Refresh profile
+on:
+  schedule:
+    - cron: '17 1 * * *'   # 08:17 Jakarta time
+  workflow_dispatch:         # "Run workflow" button for a manual refresh
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile.yml']
+permissions:
+  contents: write
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#0857C3&color_dots=#ebedf0,#D6EFFB,#71C5E8,#307FE2,#0857C3
+            dist/snake-dark.svg?palette=github-dark&color_snake=#C37408&color_dots=#161b22,#042A61,#0857C3,#307FE2,#71C5E8
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: Update snake
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  blog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: 'https://saltfarmer.github.io/blog/feed.xml'
+          max_post_count: 5
+          template: '- [$title]($url) <sub>$date</sub>$newline'
+          date_format: 'mmm d, yyyy'
+          commit_message: 'Update latest blog posts'

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120">
+<style>text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif}.w1{animation:w 9s ease-in-out infinite alternate}.w2{animation:w 13s ease-in-out infinite alternate-reverse}@keyframes w{to{transform:translateX(-120px)}}</style>
+<path class="w1" d="M0 60 Q150 20 300 60 T600 60 T900 60 T1200 60 T1500 60 V120 H0Z" fill="#307FE2" opacity=".55"/>
+<path class="w2" d="M0 80 Q150 50 300 80 T600 80 T900 80 T1200 80 T1500 80 V120 H0Z" fill="#0857C3"/>
+<text x="600" y="108" text-anchor="middle" style="font-size:16px;font-weight:600;fill:#D6EFFB;letter-spacing:.08em">FANS OF CODES AND DOTES</text></svg>
