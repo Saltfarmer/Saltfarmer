@@ -46,11 +46,11 @@ WHERE  github = 'Saltfarmer';
 
 ### ✍️ Fresh from the blog
 
-<!-- BLOG-POST-LIST:START -->- [The Lazy Genius Method: How to Do Less and Win More](https://saltfarmer.github.io/blog/self%20improvement/productivity/the-lazy-genius-method-how-to-do-less-and-win-more/) <sub>Dec 5, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [AI Agent Workflow: Stop Treating AI Like a Slot Machine](https://saltfarmer.github.io/blog/self%20improvement/ai-agent-workflow-stop-treating-ai-like-a-slot-machine/) <sub>Dec 6, 2026</sub>
+- [The Lazy Genius Method: How to Do Less and Win More](https://saltfarmer.github.io/blog/self%20improvement/productivity/the-lazy-genius-method-how-to-do-less-and-win-more/) <sub>Dec 5, 2026</sub>
 - [Trading Comfort for Speed: Upgrading My Python &amp;amp; Data Stack with Rust Tools](https://saltfarmer.github.io/blog/data%20science/developer%20tools/journal/trading-comfort-for-speed-upgrading-my-python-data-stack-with-rust-tools/) <sub>Dec 5, 2026</sub>
 - [I Tried an Open-Source Dota 2 AI Coach That Actually Reads Your Replays &lpar;And Roasts Your BKB Timings&rpar;](https://saltfarmer.github.io/blog/gaming/ai%20tools/i-tried-an-open-source-dota-2-ai-coach-that-actually-reads-your-replays-and-roasts-your-bkb-timings/) <sub>Dec 1, 2026</sub>
 - [Joining Data in Excel Without Forgetting: VLOOKUP, HLOOKUP, INDEX, MATCH, and XLOOKUP](https://saltfarmer.github.io/blog/data%20analytics/joining-data-in-excel-without-forgetting-vlookup-hlookup-index-match-and-xlookup/) <sub>Dec 1, 2026</sub>
-- [Intermediate SQL 6 : Advanced Query Architecture — Subqueries, Window Functions, Query Performance Tuning, and SQL Pivoting: A Practical Reference](https://saltfarmer.github.io/blog/data%20engineering/intermediate-sql-6-advanced-query-architecture-subqueries-window-functions-query-performance-tuning-and-sql-pivoting-a-practical-reference/) <sub>Nov 30, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated every day by a GitHub Action from the blog's RSS feed. ➜ <a href="https://saltfarmer.github.io/blog/">all posts</a></sub>
