@@ -46,8 +46,11 @@ WHERE  github = 'Saltfarmer';
 
 ### ✍️ Fresh from the blog
 
-<!-- BLOG-POST-LIST:START -->
-- [Joining Data in Excel Without Forgetting: VLOOKUP, HLOOKUP, INDEX, MATCH, and XLOOKUP](https://saltfarmer.github.io/blog/)
+<!-- BLOG-POST-LIST:START -->- [AI Agent Workflow: Stop Treating AI Like a Slot Machine](https://saltfarmer.github.io/blog/self%20improvement/ai-agent-workflow-stop-treating-ai-like-a-slot-machine/) <sub>Dec 6, 2026</sub>
+- [The Lazy Genius Method: How to Do Less and Win More](https://saltfarmer.github.io/blog/self%20improvement/productivity/the-lazy-genius-method-how-to-do-less-and-win-more/) <sub>Dec 5, 2026</sub>
+- [Trading Comfort for Speed: Upgrading My Python &amp;amp; Data Stack with Rust Tools](https://saltfarmer.github.io/blog/data%20science/developer%20tools/journal/trading-comfort-for-speed-upgrading-my-python-data-stack-with-rust-tools/) <sub>Dec 5, 2026</sub>
+- [I Tried an Open-Source Dota 2 AI Coach That Actually Reads Your Replays &lpar;And Roasts Your BKB Timings&rpar;](https://saltfarmer.github.io/blog/gaming/ai%20tools/i-tried-an-open-source-dota-2-ai-coach-that-actually-reads-your-replays-and-roasts-your-bkb-timings/) <sub>Dec 1, 2026</sub>
+- [Joining Data in Excel Without Forgetting: VLOOKUP, HLOOKUP, INDEX, MATCH, and XLOOKUP](https://saltfarmer.github.io/blog/data%20analytics/joining-data-in-excel-without-forgetting-vlookup-hlookup-index-match-and-xlookup/) <sub>Dec 1, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated every day by a GitHub Action from the blog's RSS feed. ➜ <a href="https://saltfarmer.github.io/blog/">all posts</a></sub>
@@ -57,11 +60,14 @@ WHERE  github = 'Saltfarmer';
 <table>
   <tr>
     <td><a href="https://saltfarmer.github.io/diner/"><img src="assets/game-diner.svg" width="400" alt="Dinner Dudu: serve the warung tenda before guests lose patience"></a></td>
-    <td><a href="https://saltfarmer.github.io/copter/"><img src="assets/game-copter.svg" width="400" alt="Bubu Copter: tap to fly and dodge clouds"></a></td>
+    <td><a href="https://saltfarmer.github.io/barista/"><img src="assets/game-barista.svg" width="400" alt="Barista: brew Indonesian coffee to order, from sachets to es kopi susu"></a></td>
   </tr>
   <tr>
+    <td><a href="https://saltfarmer.github.io/copter/"><img src="assets/game-copter.svg" width="400" alt="Bubu Copter: tap to fly and dodge clouds"></a></td>
     <td><a href="https://saltfarmer.github.io/bubu/"><img src="assets/game-bubu.svg" width="400" alt="Bubu Adventure: a little platformer"></a></td>
-    <td><a href="https://saltfarmer.github.io/lasthit/"><img src="assets/game-lasthit.svg" width="400" alt="Last Hit Trainer: Dota 2 last-hit practice"></a></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><a href="https://saltfarmer.github.io/lasthit/"><img src="assets/game-lasthit.svg" width="400" alt="Last Hit Trainer: Dota 2 last-hit practice"></a></td>
   </tr>
 </table>
 

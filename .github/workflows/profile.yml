@@ -38,3 +38,4 @@ jobs:
           template: '- [$title]($url) <sub>$date</sub>$newline'
           date_format: 'mmm d, yyyy'
           commit_message: 'Update latest blog posts'
+          disable_html_encoding: true   # titles already come escaped from the feed; avoid &amp;amp; and &lpar;
