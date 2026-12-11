@@ -46,11 +46,11 @@ WHERE  github = 'Saltfarmer';
 
 ### ✍️ Fresh from the blog
 
-<!-- BLOG-POST-LIST:START -->- [Barista Browser Game: How I Built an Indonesian Coffee Sim](https://saltfarmer.github.io/blog/gaming/journal/barista-browser-game-how-i-built-an-indonesian-coffee-sim/) <sub>Dec 7, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [5 Mental Models for Problem Solving: What Actually Works](https://saltfarmer.github.io/blog/self%20improvement/5-mental-models-for-problem-solving-what-actually-works/) <sub>Dec 10, 2026</sub>
+- [Claude 101 1 : How Claude Works and How to Set It Up](https://saltfarmer.github.io/blog/ai%20tools/claude-101-1-how-claude-works-and-how-to-set-it-up/) <sub>Dec 10, 2026</sub>
+- [Barista Browser Game: How I Built an Indonesian Coffee Sim](https://saltfarmer.github.io/blog/gaming/journal/barista-browser-game-how-i-built-an-indonesian-coffee-sim/) <sub>Dec 7, 2026</sub>
 - [Marco Polo From Venice to Xanadu: Enjoying Every Small Journey](https://saltfarmer.github.io/blog/books/marco-polo-from-venice-to-xanadu-enjoying-every-small-journey/) <sub>Dec 7, 2026</sub>
 - [AI Agent Workflow: Stop Treating AI Like a Slot Machine](https://saltfarmer.github.io/blog/self%20improvement/ai-agent-workflow-stop-treating-ai-like-a-slot-machine/) <sub>Dec 6, 2026</sub>
-- [The Lazy Genius Method: How to Do Less and Win More](https://saltfarmer.github.io/blog/self%20improvement/productivity/the-lazy-genius-method-how-to-do-less-and-win-more/) <sub>Dec 5, 2026</sub>
-- [Trading Comfort for Speed: Upgrading My Python &amp; Data Stack with Rust Tools](https://saltfarmer.github.io/blog/data%20science/developer%20tools/journal/trading-comfort-for-speed-upgrading-my-python-data-stack-with-rust-tools/) <sub>Dec 5, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated every day by a GitHub Action from the blog's RSS feed. ➜ <a href="https://saltfarmer.github.io/blog/">all posts</a></sub>
