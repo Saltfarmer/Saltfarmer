@@ -46,11 +46,11 @@ WHERE  github = 'Saltfarmer';
 
 ### ✍️ Fresh from the blog
 
-<!-- BLOG-POST-LIST:START -->- [Claude 101 2 : Stop Reading Walls of AI Text With /tldr](https://saltfarmer.github.io/blog/ai%20tools/claude-101-2-stop-reading-walls-of-ai-text-with-tldr/) <sub>Dec 12, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Claude 101 3 : Prototyping and Slide Decks With Claude Design](https://saltfarmer.github.io/blog/ai%20tools/claude-101-3-prototyping-and-slide-decks-with-claude-design/) <sub>Dec 13, 2026</sub>
+- [Impala Lab: Browser SQL Sandbox for Banking Trainees](https://saltfarmer.github.io/blog/data%20engineering/journal/impala-lab-browser-sql-sandbox-for-banking-trainees/) <sub>Dec 13, 2026</sub>
+- [Claude 101 2 : Stop Reading Walls of AI Text With /tldr](https://saltfarmer.github.io/blog/ai%20tools/claude-101-2-stop-reading-walls-of-ai-text-with-tldr/) <sub>Dec 12, 2026</sub>
 - [How to Sell Without Sounding Salesy in a 9-to-5 Job](https://saltfarmer.github.io/blog/self%20improvement/how-to-sell-without-sounding-salesy-in-a-9-to-5-job/) <sub>Dec 12, 2026</sub>
 - [5 Mental Models for Problem Solving: What Actually Works](https://saltfarmer.github.io/blog/self%20improvement/5-mental-models-for-problem-solving-what-actually-works/) <sub>Dec 10, 2026</sub>
-- [Claude 101 1 : How Claude Works and How to Set It Up](https://saltfarmer.github.io/blog/ai%20tools/claude-101-1-how-claude-works-and-how-to-set-it-up/) <sub>Dec 10, 2026</sub>
-- [Barista Browser Game: How I Built an Indonesian Coffee Sim](https://saltfarmer.github.io/blog/gaming/journal/barista-browser-game-how-i-built-an-indonesian-coffee-sim/) <sub>Dec 7, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated every day by a GitHub Action from the blog's RSS feed. ➜ <a href="https://saltfarmer.github.io/blog/">all posts</a></sub>
