@@ -46,11 +46,11 @@ WHERE  github = 'Saltfarmer';
 
 ### ✍️ Fresh from the blog
 
-<!-- BLOG-POST-LIST:START -->- [First Principles Thinking: Stop Copying, Start Solving](https://saltfarmer.github.io/blog/self%20improvement/first-principles-thinking-stop-copying-start-solving/) <sub>Dec 14, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Winning BRI Data Community Story Telling #2](https://saltfarmer.github.io/blog/journal/winning-bri-data-community-story-telling-2/) <sub>Dec 15, 2026</sub>
+- [First Principles Thinking: Stop Copying, Start Solving](https://saltfarmer.github.io/blog/self%20improvement/first-principles-thinking-stop-copying-start-solving/) <sub>Dec 14, 2026</sub>
 - [Claude 101 3 : Prototyping and Slide Decks With Claude Design](https://saltfarmer.github.io/blog/ai%20tools/claude-101-3-prototyping-and-slide-decks-with-claude-design/) <sub>Dec 13, 2026</sub>
 - [Impala Lab: Browser SQL Sandbox for Banking Trainees](https://saltfarmer.github.io/blog/data%20engineering/journal/impala-lab-browser-sql-sandbox-for-banking-trainees/) <sub>Dec 13, 2026</sub>
 - [Claude 101 2 : Stop Reading Walls of AI Text With /tldr](https://saltfarmer.github.io/blog/ai%20tools/claude-101-2-stop-reading-walls-of-ai-text-with-tldr/) <sub>Dec 12, 2026</sub>
-- [How to Sell Without Sounding Salesy in a 9-to-5 Job](https://saltfarmer.github.io/blog/self%20improvement/how-to-sell-without-sounding-salesy-in-a-9-to-5-job/) <sub>Dec 12, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated every day by a GitHub Action from the blog's RSS feed. ➜ <a href="https://saltfarmer.github.io/blog/">all posts</a></sub>
